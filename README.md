@@ -13,7 +13,7 @@ This machine learning and data science project asks whether a controller can red
 
 2. In Jupyter, run all cells from top to bottom. The notebook regenerates the scenarios, trains the policies, and produces the evaluation tables and plots. The grid data are embedded, so there is no separate dataset download.
 
-For Colab, upload the notebook and select **Runtime > Run all**. To edit the report, upload the LaTeX ZIP to Overleaf and compile with pdfLaTeX.
+For Colab, upload the notebook and select **Runtime > Run all**.
 
 ## Dataset and experiment
 
