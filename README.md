@@ -8,7 +8,7 @@ This machine learning and data science project asks whether a controller can red
 
    ```bash
    python -m pip install notebook numpy matplotlib
-   python -m notebook Grid_Topology_RL_Commented.ipynb
+   python -m notebook Grid-Topology-RL.ipynb
    ```
 
 2. In Jupyter, run all cells from top to bottom. The notebook regenerates the scenarios, trains the policies, and produces the evaluation tables and plots. The grid data are embedded, so there is no separate dataset download.
